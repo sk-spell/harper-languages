@@ -141,16 +141,16 @@
       "description": "Slovak dictionary data for Harper, the offline grammar and spell checker",
       "licence": "Apache-2.0",
       "licence_files": [],
-      "release": "plugin-v0.6.0",
+      "release": "plugin-v0.7.0",
       "released": "2027-01-01",
       "reviewed_by_native_speaker": null,
       "plugins": [
         {
           "id": "sk",
           "file": "harper-sk.wasm",
-          "size": 10068327,
-          "download": "https://github.com/sk-spell/harper-sk/releases/download/plugin-v0.6.0/harper-sk.wasm",
-          "sha256": "https://github.com/sk-spell/harper-sk/releases/download/plugin-v0.6.0/harper-sk.wasm.sha256"
+          "size": 10036904,
+          "download": "https://github.com/sk-spell/harper-sk/releases/download/plugin-v0.7.0/harper-sk.wasm",
+          "sha256": "https://github.com/sk-spell/harper-sk/releases/download/plugin-v0.7.0/harper-sk.wasm.sha256"
         }
       ]
     },
