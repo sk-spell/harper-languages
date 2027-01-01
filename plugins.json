@@ -2,6 +2,25 @@
   "topic": "harper-language-plugin",
   "plugins": [
     {
+      "repository": "Dronakurl/harper-german",
+      "url": "https://github.com/Dronakurl/harper-german",
+      "description": "German for harper: spelling, grammar and style checking as a WebAssembly plugin (plugin system is work in progress)",
+      "licence": "Apache-2.0",
+      "licence_files": [],
+      "release": "latest",
+      "released": "2026-10-17",
+      "reviewed_by_native_speaker": null,
+      "plugins": [
+        {
+          "id": "de",
+          "file": "harper-de.wasm",
+          "size": 46311447,
+          "download": "https://github.com/Dronakurl/harper-german/releases/download/latest/harper-de.wasm",
+          "sha256": "https://github.com/Dronakurl/harper-german/releases/download/latest/harper-de.wasm.sha256"
+        }
+      ]
+    },
+    {
       "repository": "PolyglotOpenstreetmap/harper-es",
       "url": "https://github.com/PolyglotOpenstreetmap/harper-es",
       "description": "Spanish version of Harper spelling and grammar checker ",
@@ -113,6 +132,25 @@
           "size": 9649628,
           "download": "https://github.com/PolyglotOpenstreetmap/harper-pt/releases/download/plugin-v0.1.0/harper-pt.wasm",
           "sha256": "https://github.com/PolyglotOpenstreetmap/harper-pt/releases/download/plugin-v0.1.0/harper-pt.wasm.sha256"
+        }
+      ]
+    },
+    {
+      "repository": "sk-spell/harper-sk",
+      "url": "https://github.com/sk-spell/harper-sk",
+      "description": "Slovak dictionary data for Harper, the offline grammar and spell checker",
+      "licence": "Apache-2.0",
+      "licence_files": [],
+      "release": "plugin-v0.6.0",
+      "released": "2027-01-01",
+      "reviewed_by_native_speaker": null,
+      "plugins": [
+        {
+          "id": "sk",
+          "file": "harper-sk.wasm",
+          "size": 10068327,
+          "download": "https://github.com/sk-spell/harper-sk/releases/download/plugin-v0.6.0/harper-sk.wasm",
+          "sha256": "https://github.com/sk-spell/harper-sk/releases/download/plugin-v0.6.0/harper-sk.wasm.sha256"
         }
       ]
     },
