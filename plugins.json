@@ -1,0 +1,143 @@
+{
+  "topic": "harper-language-plugin",
+  "plugins": [
+    {
+      "repository": "PolyglotOpenstreetmap/harper-es",
+      "url": "https://github.com/PolyglotOpenstreetmap/harper-es",
+      "description": "Spanish version of Harper spelling and grammar checker ",
+      "licence": "Apache-2.0",
+      "licence_files": [
+        "LICENSE-APACHE-2.0",
+        "LICENSE-CC-BY-SA-4.0",
+        "LICENSE-MPL-1.1"
+      ],
+      "release": "plugin-v0.1.0",
+      "released": "2026-12-26",
+      "reviewed_by_native_speaker": null,
+      "plugins": [
+        {
+          "id": "es",
+          "file": "harper-es.wasm",
+          "size": 44239561,
+          "download": "https://github.com/PolyglotOpenstreetmap/harper-es/releases/download/plugin-v0.1.0/harper-es.wasm",
+          "sha256": "https://github.com/PolyglotOpenstreetmap/harper-es/releases/download/plugin-v0.1.0/harper-es.wasm.sha256"
+        }
+      ]
+    },
+    {
+      "repository": "PolyglotOpenstreetmap/harper-fr",
+      "url": "https://github.com/PolyglotOpenstreetmap/harper-fr",
+      "description": "French implementation of Harper spelling and grammar checker",
+      "licence": "Apache-2.0",
+      "licence_files": [
+        "LICENSE-APACHE-2.0",
+        "LICENSE-CC-BY-SA-4.0",
+        "LICENSE-MPL-2.0"
+      ],
+      "release": "plugin-v0.1.0",
+      "released": "2026-12-26",
+      "reviewed_by_native_speaker": null,
+      "plugins": [
+        {
+          "id": "fr",
+          "file": "harper-fr.wasm",
+          "size": 30841111,
+          "download": "https://github.com/PolyglotOpenstreetmap/harper-fr/releases/download/plugin-v0.1.0/harper-fr.wasm",
+          "sha256": "https://github.com/PolyglotOpenstreetmap/harper-fr/releases/download/plugin-v0.1.0/harper-fr.wasm.sha256"
+        }
+      ]
+    },
+    {
+      "repository": "PolyglotOpenstreetmap/harper-it",
+      "url": "https://github.com/PolyglotOpenstreetmap/harper-it",
+      "description": "Italian version of Harper spelling and grammar checker",
+      "licence": "Apache-2.0",
+      "licence_files": [
+        "LICENSE-APACHE-2.0",
+        "LICENSE-CC-BY-SA-4.0",
+        "LICENSE-GPL-3.0"
+      ],
+      "release": "plugin-v0.1.0",
+      "released": "2026-12-26",
+      "reviewed_by_native_speaker": null,
+      "plugins": [
+        {
+          "id": "it",
+          "file": "harper-it.wasm",
+          "size": 37697483,
+          "download": "https://github.com/PolyglotOpenstreetmap/harper-it/releases/download/plugin-v0.1.0/harper-it.wasm",
+          "sha256": "https://github.com/PolyglotOpenstreetmap/harper-it/releases/download/plugin-v0.1.0/harper-it.wasm.sha256"
+        }
+      ]
+    },
+    {
+      "repository": "PolyglotOpenstreetmap/harper-nl",
+      "url": "https://github.com/PolyglotOpenstreetmap/harper-nl",
+      "description": "Dutch implementation of Harper spell and grammar checker",
+      "licence": "Apache-2.0",
+      "licence_files": [
+        "LICENSE-APACHE-2.0",
+        "LICENSE-CC-BY-SA-4.0",
+        "LICENSE-OPENTAAL.txt"
+      ],
+      "release": "plugin-v0.1.0",
+      "released": "2026-12-26",
+      "reviewed_by_native_speaker": null,
+      "plugins": [
+        {
+          "id": "nl",
+          "file": "harper-nl.wasm",
+          "size": 26587765,
+          "download": "https://github.com/PolyglotOpenstreetmap/harper-nl/releases/download/plugin-v0.1.0/harper-nl.wasm",
+          "sha256": "https://github.com/PolyglotOpenstreetmap/harper-nl/releases/download/plugin-v0.1.0/harper-nl.wasm.sha256"
+        }
+      ]
+    },
+    {
+      "repository": "PolyglotOpenstreetmap/harper-pt",
+      "url": "https://github.com/PolyglotOpenstreetmap/harper-pt",
+      "description": "Portuguese version of Harper",
+      "licence": "Apache-2.0",
+      "licence_files": [
+        "LICENSE-APACHE-2.0",
+        "LICENSE-CC-BY-SA-4.0",
+        "LICENSE-MPL-1.1"
+      ],
+      "release": "plugin-v0.1.0",
+      "released": "2026-12-26",
+      "reviewed_by_native_speaker": null,
+      "plugins": [
+        {
+          "id": "pt",
+          "file": "harper-pt.wasm",
+          "size": 9649628,
+          "download": "https://github.com/PolyglotOpenstreetmap/harper-pt/releases/download/plugin-v0.1.0/harper-pt.wasm",
+          "sha256": "https://github.com/PolyglotOpenstreetmap/harper-pt/releases/download/plugin-v0.1.0/harper-pt.wasm.sha256"
+        }
+      ]
+    },
+    {
+      "repository": "PolyglotOpenstreetmap/harper-uk",
+      "url": "https://github.com/PolyglotOpenstreetmap/harper-uk",
+      "description": "Ukrainian version of Harper spelling and grammar checker",
+      "licence": "Apache-2.0",
+      "licence_files": [
+        "LICENSE-APACHE-2.0",
+        "LICENSE-CC-BY-SA-4.0",
+        "LICENSE-MPL-1.1"
+      ],
+      "release": "plugin-v0.1.0",
+      "released": "2026-12-26",
+      "reviewed_by_native_speaker": null,
+      "plugins": [
+        {
+          "id": "uk",
+          "file": "harper-uk.wasm",
+          "size": 9616730,
+          "download": "https://github.com/PolyglotOpenstreetmap/harper-uk/releases/download/plugin-v0.1.0/harper-uk.wasm",
+          "sha256": "https://github.com/PolyglotOpenstreetmap/harper-uk/releases/download/plugin-v0.1.0/harper-uk.wasm.sha256"
+        }
+      ]
+    }
+  ]
+}

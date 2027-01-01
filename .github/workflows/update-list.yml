@@ -1,0 +1,36 @@
+name: Update the list
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [build_list.py, README.md, .github/workflows/update-list.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-list
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the list
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 build_list.py --json plugins.json --readme README.md
+      - name: Commit when it changed
+        run: |
+          if git diff --quiet; then
+            echo "no change"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update the list of plugins"
+          git push
